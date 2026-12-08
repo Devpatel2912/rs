@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+sshtunnel>=0.4
+python-dotenv>=1.0
+fastapi>=0.110
+uvicorn>=0.29

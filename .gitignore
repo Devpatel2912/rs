@@ -1,0 +1,6 @@
+.env
+market_data.npz
+cache/
+__pycache__/
+*.py[cod]
+.DS_Store
